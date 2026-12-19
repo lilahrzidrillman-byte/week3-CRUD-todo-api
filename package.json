@@ -1,0 +1,19 @@
+{
+  "name": "week3-crud-todo-api",
+  "version": "1.0.0",
+  "description": "Week 3 CRUD Todo API assignment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "node --test"
+  },
+  "keywords": ["express", "crud", "todo", "api"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
